@@ -1,0 +1,27 @@
+[context.branch-deploy.environment]
+NODE_ENV="development"
+BUILD_ENV = "development"
+NEXT_PUBLIC_CALCULATORS = "https://your-calculators-service.example.com/"
+NEXT_PUBLIC_BLOGS = "https://your-blogs-service.example.com/api/v1/"
+NEXT_PUBLIC_USER = "https://your-users-service.example.com/api/v1/"
+NEXT_PUBLIC_STRIPE= "pk_test_your_stripe_publishable_key"
+NEXT_PUBLIC_WEB_GOOGLE_APIKEY="your_google_maps_api_key"
+
+[context.production.environment]
+NODE_ENV="production"
+BUILD_ENV = "production"
+NEXT_PUBLIC_CALCULATORS = "https://your-calculators-service.example.com/"
+NEXT_PUBLIC_BLOGS = "https://your-blogs-service.example.com/api/v1/"
+NEXT_PUBLIC_USER = "https://your-users-service.example.com/api/v1/"
+NEXT_PUBLIC_STRIPE= "pk_live_your_stripe_publishable_key"
+NEXT_PUBLIC_GOOGLE_ANALYTICS="your_ga_measurement_id"
+NEXT_PUBLIC_WEB_GOOGLE_APIKEY="your_google_maps_api_key"
+
+
+[context.dev.environment]
+NODE_ENV="development"
+BUILD_ENV = "development"
+NEXT_PUBLIC_CALCULATORS = "https://your-calculators-service.example.com/"
+NEXT_PUBLIC_BLOGS = "https://your-blogs-service.example.com/api/v1/"
+NEXT_PUBLIC_USER = "https://your-users-service.example.com/api/v1/"
+NEXT_PUBLIC_STRIPE= "pk_test_your_stripe_publishable_key"
