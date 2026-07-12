@@ -6,7 +6,7 @@ import { AnimationOnScroll } from "react-animation-on-scroll";
 import { useRouter } from "next/router";
 
 const Container = styled.div`
-  background-image: url("/placeholder.png");
+  background-image: url("/ph/shipper_batchbg_png.png");
   background-repeat: repeat;
   background-size: cover;
   display: flex;
@@ -120,8 +120,8 @@ const Batch = () => {
         >
           <Row justify="center">
             <AnimationOnScroll animateIn="animate__fadeInUp">
-              <ImgMobile src="/placeholder.png" alt="batchLaptop" />
-              <ImgMobile2 src="/placeholder.png" alt="batchLaptopMobile" />
+              <ImgMobile src="/ph/shipper_tech_batchlaptop_webp.png" alt="batchLaptop" />
+              <ImgMobile2 src="/ph/carriers_batchlaptopmobile_png.png" alt="batchLaptopMobile" />
             </AnimationOnScroll>
           </Row>
         </Col>

@@ -100,7 +100,7 @@ const Program = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="/placeholder.png"
+                    src="/ph/career_arrow_png.png"
                   />
                   <Bullet>{item}</Bullet>
                 </Row>
@@ -131,7 +131,7 @@ const Program = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="/placeholder.png"
+                    src="/ph/career_arrow_png.png"
                   />
                   <Bullet>{item}</Bullet>
                 </Row>
@@ -162,7 +162,7 @@ const Program = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="/placeholder.png"
+                    src="/ph/career_arrow_png.png"
                   />
                   <Bullet>{item}</Bullet>
                 </Row>

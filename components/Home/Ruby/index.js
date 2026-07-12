@@ -57,7 +57,7 @@ const Ruby = () => {
                 objectFit="contain"
                 width={200}
                 height={200}
-                src="/placeholder.png"
+                src="/ph/home_ruby_png.png"
                 alt="ruby"
               />
             </AnimationOnScroll>
@@ -91,7 +91,7 @@ const Ruby = () => {
                 width={500}
                 height={500}
                 alt="rubyleft"
-                src="/placeholder.png"
+                src="/ph/carriers_rubyleft_webp.png"
                 objectFit="contain"
               />
             </AnimationOnScroll>

@@ -78,7 +78,7 @@ const Detail = () => {
       title2: "Existing Customers",
       para2:
         "Achieve more by offering more, including brokerage, container terminal management, dedicated fleet operations, and fulfillment services.",
-      img: "/placeholder.png",
+      img: "/ph/agency_agency1_jpg.png",
       bg: "#bea6da",
       pos: true,
     },
@@ -89,7 +89,7 @@ const Detail = () => {
       title2: "Seamless Business",
       para2:
         "Earn uncapped, competitive weekly gross revenue! Please take advantage of our wide network for business opportunities to grow.",
-      img: "/placeholder.png",
+      img: "/ph/agency_agency2_png.png",
       bg: "#fa4515",
       pos: false,
     },
@@ -100,7 +100,7 @@ const Detail = () => {
       title2: "Expert Support",
       para2:
         "Ensure every challenge is handled as a team with CDL 1000 support 24/7.",
-      img: "/placeholder.png",
+      img: "/ph/agency_agency3_png.png",
       bg: "#e4e835",
       pos: true,
     },

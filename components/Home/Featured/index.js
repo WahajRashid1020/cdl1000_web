@@ -32,19 +32,19 @@ const ContainerMobile = styled.div`
 const data = [
   {
     image:
-      "/placeholder.png",
+      "/ph/home_usatoday_png.png",
   },
   {
-    image: "/placeholder.png",
+    image: "/ph/home_foxnews_png.png",
   },
   {
-    image: "/placeholder.png",
+    image: "/ph/home_nbc_png.png",
   },
   {
-    image: "/placeholder.png",
+    image: "/ph/home_forbes_png.png",
   },
   {
-    image: "/placeholder.png",
+    image: "/ph/home_cbs_png.png",
   },
 ];
 
@@ -60,7 +60,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/placeholder.png"
+                  src="/ph/home_usatoday_png.png"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -73,7 +73,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/placeholder.png"
+                  src="/ph/home_foxnews_png.png"
                   height={100}
                   width={100}
                   objectFit="contain"
@@ -86,7 +86,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/placeholder.png"
+                  src="/ph/home_nbc_png.png"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -99,7 +99,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/placeholder.png"
+                  src="/ph/home_forbes_png.png"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -112,7 +112,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/placeholder.png"
+                  src="/ph/home_cbs_png.png"
                   height={150}
                   width={150}
                   objectFit="contain"

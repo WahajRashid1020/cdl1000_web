@@ -120,7 +120,7 @@ const Header = () => {
                 height={485}
                 width={405}
                 objectFit="contain"
-                src="/placeholder.png"
+                src="/ph/shipper_shipperheader_webp.png"
                 alt="shipheader"
               />
             </AnimationOnScroll>

@@ -15,14 +15,15 @@ const apiRequest = async function (url, options) {
       if (options?.url === "customer") {
         return false;
       } else {
-        Modal.error({
-          title: "Error",
-          content: error?.response?.data?.detail?.message
-            ? error?.response?.data?.detail?.message
-            : error?.response?.data?.message
-            ? error?.response?.data?.message
-            : error?.response?.data?.data?.message,
-        });
+        const message =
+          error?.response?.data?.detail?.message ||
+          error?.response?.data?.message ||
+          error?.response?.data?.data?.message;
+        // Only surface a modal when the server actually returned a message.
+        // Prevents empty "Error" pop-ups when the backend is unreachable.
+        if (message) {
+          Modal.error({ title: "Error", content: message });
+        }
       }
     } else if (error?.response?.status === 304) {
       return error?.response?.status;

@@ -38,7 +38,7 @@ const RightContainer = styled.div`
     display: none;
   }
   background-size: cover;
-  background-image: url("/placeholder.png");
+  background-image: url("/ph/shipper_drayage_bluetruck_jpeg.png");
   background-position: center;
   display: flex;
   justify-content: center;
@@ -52,7 +52,7 @@ const RightContainerMobile = styled.div`
   height: 50vh;
   width: 100vw;
   background-size: cover;
-  background-image: url("/placeholder.png");
+  background-image: url("/ph/shipper_drayage_bluetruck_jpeg.png");
   background-position: center;
   display: flex;
   justify-content: center;

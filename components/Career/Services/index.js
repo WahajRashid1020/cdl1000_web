@@ -23,7 +23,7 @@ const LeftContainer = styled.div`
   align-items: center;
   background-color: #eedfce;
   &:hover {
-    background-image: url("/placeholder.png");
+    background-image: url("/ph/career_shipperhov_png.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -41,7 +41,7 @@ const CenterContainer = styled.div`
   align-items: center;
   background-color: white;
   &:hover {
-    background-image: url("/placeholder.png");
+    background-image: url("/ph/career_shipperhov_png.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -59,7 +59,7 @@ const RightContainer = styled.div`
   align-items: center;
   background-color: #eedfce;
   &:hover {
-    background-image: url("/placeholder.png");
+    background-image: url("/ph/career_shipperhov_png.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;

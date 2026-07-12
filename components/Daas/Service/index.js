@@ -184,7 +184,7 @@ const Service = () => {
                 <Row justify="start">
                   <SmallTitle>Located near every major port/ramp</SmallTitle>
                   <ImgMap
-                    src="/placeholder.png"
+                    src="/ph/shipper_drayage_drayagemap_webp.png"
                     alt="daasserv"
                   />
                 </Row>

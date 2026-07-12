@@ -5,7 +5,7 @@ import { AnimationOnScroll } from "react-animation-on-scroll";
 import { useRouter } from "next/router";
 
 const Container = styled.div`
-  background-image: url("/placeholder.png");
+  background-image: url("/ph/home_liftingbg_png.png");
   background-repeat: no-repeat;
   background-size: cover;
   padding-block: 5rem;

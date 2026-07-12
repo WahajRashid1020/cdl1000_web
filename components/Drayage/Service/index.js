@@ -186,7 +186,7 @@ const Service = () => {
                 <Row justify="start">
                   <SmallTitle>Terminal locations</SmallTitle>
                   <ImgMap
-                    src="/placeholder.png"
+                    src="/ph/shipper_drayage_drayagemap_webp.png"
                     alt="drayageMap"
                   />
                 </Row>
@@ -249,7 +249,7 @@ const Service = () => {
           <TerminalLocationsMobile>
             <Col justify="start">
               <DrayageDotLogo
-                src="/placeholder.png"
+                src="/ph/shipper_drayage_drayagedotlogo_png.png"
                 alt="drayagedotlogo"
               />
               <SmallTitle>Terminal locations</SmallTitle>

@@ -438,7 +438,7 @@ const Jobopening = () => {
                       height={20}
                       objectFit="contain"
                       width={20}
-                      src="/placeholder.png"
+                      src="/ph/career_arrow_png.png"
                       alt="arrow"
                     />
                     <Bullet>{it}</Bullet>
@@ -464,7 +464,7 @@ const Jobopening = () => {
                       width={20}
                       objectFit="contain"
                       height={20}
-                      src="/placeholder.png"
+                      src="/ph/career_arrow_png.png"
                       alt="arr"
                     />
                     <Bullet>{it}</Bullet>
