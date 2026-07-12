@@ -52,7 +52,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_pto_png.png"
+                  src="/ph/career_pto_png.svg"
                   alt="pto"
                 />
               </Row>
@@ -69,7 +69,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_401k_png.png"
+                  src="/ph/career_401k_png.svg"
                   alt="401k"
                 />
               </Row>
@@ -85,7 +85,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_life_insurance_png.png"
+                  src="/ph/career_life_insurance_png.svg"
                   alt="life insurance"
                 />
               </Row>
@@ -102,7 +102,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_paid_holidays_png.png"
+                  src="/ph/career_paid_holidays_png.svg"
                   alt="paid holidays"
                 />
               </Row>
@@ -118,7 +118,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_medical_benefits_png.png"
+                  src="/ph/career_medical_benefits_png.svg"
                   alt="medical benefit"
                 />
               </Row>
@@ -134,7 +134,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_dental_png.png"
+                  src="/ph/career_dental_png.svg"
                   alt="dental"
                 />
               </Row>
@@ -150,7 +150,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_vision_insurance_png.png"
+                  src="/ph/career_vision_insurance_png.svg"
                   alt="vission insurance"
                 />
               </Row>
@@ -166,7 +166,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_compensation_png.png"
+                  src="/ph/career_compensation_png.svg"
                   alt="compensation"
                 />
               </Row>
@@ -182,7 +182,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_supplemental_offering_png.png"
+                  src="/ph/career_supplemental_offering_png.svg"
                   alt="supplemental"
                 />
               </Row>
@@ -198,7 +198,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="/ph/career_snacks_png.png"
+                  src="/ph/career_snacks_png.svg"
                   alt="snacks"
                 />
               </Row>

@@ -163,7 +163,7 @@ const BlogList = ({ blogData, loading }) => {
                         src={
                           item?.cover_photo
                             ? item?.cover_photo
-                            : "/ph/home_blog1_webp.png"
+                            : "/ph/home_blog1_webp.svg"
                         }
                       />
                     }
@@ -191,7 +191,7 @@ const BlogList = ({ blogData, loading }) => {
           ))
         ) : (
           <Image
-            src="/ph/home_nodata_cuate_svg.png"
+            src="/ph/home_nodata_cuate_svg.svg"
             alt="empty"
             objectFit="contain"
             width={500}

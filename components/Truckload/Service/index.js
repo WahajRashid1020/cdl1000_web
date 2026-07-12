@@ -183,7 +183,7 @@ const Service = () => {
               <TerminalLocations>
                 <Row justify="start">
                   <SmallTitle>Located near every major port/ramp</SmallTitle>
-                  <ImgMap src="/ph/shipper_drayage_drayagemap_webp.png" alt="mapdr" />
+                  <ImgMap src="/ph/shipper_drayage_drayagemap_webp.svg" alt="mapdr" />
                 </Row>
                 <GetAQuote
                   size="large"
@@ -240,7 +240,7 @@ const Service = () => {
 
           <TerminalLocationsMobile>
             <Col justify="start" style={{ padding: "1rem" }}>
-              <DrayageDotLogo src="/ph/shipper_drayage_drayagedotlogo_png.png" />
+              <DrayageDotLogo src="/ph/shipper_drayage_drayagedotlogo_png.svg" />
               <SmallTitle>Located near every major port/ramp</SmallTitle>
               <Description>Atlanta</Description>
               <Description>Chicago</Description>

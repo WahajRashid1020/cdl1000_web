@@ -158,7 +158,7 @@ const Signup = () => {
                   width={500}
                   height={500}
                   objectFit="contain"
-                  src="/ph/login_drayagesignup_png.png"
+                  src="/ph/login_drayagesignup_png.svg"
                   alt="drysignup"
                 />
               </Col>
@@ -177,7 +177,7 @@ const Signup = () => {
                   width={400}
                   height={400}
                   objectFit="contain"
-                  src="/ph/login_drayagesignupdots_png.png"
+                  src="/ph/login_drayagesignupdots_png.svg"
                   alt="signupdots"
                 />
               </Col>

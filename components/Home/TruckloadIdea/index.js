@@ -77,7 +77,7 @@ const TruckloadIdea = () => {
                 objectFit="contain"
                 width="100%"
                 height="100px"
-                src="/ph/home_truckload1_png.png"
+                src="/ph/home_truckload1_png.svg"
                 alt="truckload"
               />
             </AnimationOnScroll>
@@ -96,7 +96,7 @@ const TruckloadIdea = () => {
                 objectFit="contain"
                 width="100%"
                 height="100px"
-                src="/ph/home_truckload2_png.png"
+                src="/ph/home_truckload2_png.svg"
                 alt="truckload2"
               />
             </AnimationOnScroll>
@@ -115,7 +115,7 @@ const TruckloadIdea = () => {
                 objectFit="contain"
                 width="100%"
                 height="100px"
-                src="/ph/home_truckload3_png.png"
+                src="/ph/home_truckload3_png.svg"
                 alt="truckload3"
               />
             </AnimationOnScroll>

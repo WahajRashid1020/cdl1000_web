@@ -4,7 +4,7 @@ import { Col, Row, Button, Form, Input, Card } from "antd";
 import apiRequest from "../../../common/apiRequest";
 
 const Container = styled.div`
-  background-image: url("/ph/contactus_calculatorbg_png.png");
+  background-image: url("/ph/contactus_calculatorbg_png.svg");
   background-repeat: no-repeat;
   background-size: cover;
   padding-block: 5rem;

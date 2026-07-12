@@ -4,7 +4,7 @@ import styled from "styled-components";
 import { AnimationOnScroll } from "react-animation-on-scroll";
 import { useRouter } from "next/router";
 const Container = styled.div`
-  background-image: url("/ph/shipper_drayage_drayageheader_png.png");
+  background-image: url("/ph/shipper_drayage_drayageheader_png.svg");
   background-repeat: repeat;
   background-size: cover;
   display: flex;
@@ -16,7 +16,7 @@ const Container = styled.div`
     height: 105vh;
   }
   @media screen and (max-width: 450px) {
-    background-image: url("/ph/shipper_drayage_blogsheadermb_png.png");
+    background-image: url("/ph/shipper_drayage_blogsheadermb_png.svg");
     padding-bottom: 5rem;
   }
 `;
@@ -82,7 +82,7 @@ const Header = () => {
           <Row justify="center">
             <AnimationOnScroll animateIn="animate__fadeInUp" initiallyVisible>
               <ImgLeft
-                src="/ph/shipper_serviceruby_png.png"
+                src="/ph/shipper_serviceruby_png.svg"
                 alt="serviceRuby"
               />
             </AnimationOnScroll>

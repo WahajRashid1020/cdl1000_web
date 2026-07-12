@@ -79,7 +79,7 @@ function MyApp({ Component, pageProps }) {
         <meta property="og:type" content="website" />
         <meta
           property="og:image"
-          content="/ph/cdl_jpeg.png"
+          content="/ph/cdl_jpeg.svg"
         />
         <meta
           property="og:description"

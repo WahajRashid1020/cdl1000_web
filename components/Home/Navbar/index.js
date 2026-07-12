@@ -147,7 +147,7 @@ const Navbar = ({ black = false }) => {
           icon={
             <img
               src={
-                "/ph/home_drayage_png.png"
+                "/ph/home_drayage_png.svg"
               }
               alt="drayage"
             />
@@ -161,7 +161,7 @@ const Navbar = ({ black = false }) => {
             <img
               width={28}
               src={
-                "/ph/shipper_servicetruckload_png.png"
+                "/ph/shipper_servicetruckload_png.svg"
               }
               alt="serviceTruckload"
             />
@@ -174,7 +174,7 @@ const Navbar = ({ black = false }) => {
           icon={
             <img
               src={
-                "/ph/home_technology_png.png"
+                "/ph/home_technology_png.svg"
               }
               alt="technology"
             />
@@ -188,7 +188,7 @@ const Navbar = ({ black = false }) => {
             <img
               width={28}
               src={
-                "/ph/home_blackdaas_png.png"
+                "/ph/home_blackdaas_png.svg"
               }
               alt="daas"
             />
@@ -240,7 +240,7 @@ const Navbar = ({ black = false }) => {
           {visibleDrawer == true ? null : (
             <LogoImg
               small={small}
-              src="/ph/home_logo_svg.png"
+              src="/ph/home_logo_svg.svg"
               onClick={() => router.push("/")}
               alt="logo"
             />
@@ -455,7 +455,7 @@ const Navbar = ({ black = false }) => {
                     icon={
                       <img
                         src={
-                          "/ph/home_drayage_png.png"
+                          "/ph/home_drayage_png.svg"
                         }
                         alt="drayage"
                       />
@@ -469,7 +469,7 @@ const Navbar = ({ black = false }) => {
                       <img
                         width={28}
                         src={
-                          "/ph/shipper_servicetruckload_png.png"
+                          "/ph/shipper_servicetruckload_png.svg"
                         }
                         alt="serviceTruckload"
                       />
@@ -486,7 +486,7 @@ const Navbar = ({ black = false }) => {
                     icon={
                       <img
                         src={
-                          "/ph/home_technology_png.png"
+                          "/ph/home_technology_png.svg"
                         }
                         alt="technology"
                       />
@@ -503,7 +503,7 @@ const Navbar = ({ black = false }) => {
                     icon={
                       <img
                         src={
-                          "/ph/home_technology_png.png"
+                          "/ph/home_technology_png.svg"
                         }
                         alt="technology"
                       />

@@ -105,7 +105,7 @@ const Header = () => {
                 height={400}
                 width={400}
                 objectFit="contain"
-                src="/ph/carriers_forcarriers_webp.png"
+                src="/ph/carriers_forcarriers_webp.svg"
                 alt="forcarriers"
               />
             </AnimationOnScroll>

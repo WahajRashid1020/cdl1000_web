@@ -5,7 +5,7 @@ import { AnimationOnScroll } from "react-animation-on-scroll";
 import { useRouter } from "next/router";
 import Image from "next/image";
 const Container = styled.div`
-  background-image: url("/ph/shipper_drayage_drayageheader_png.png");
+  background-image: url("/ph/shipper_drayage_drayageheader_png.svg");
   background-repeat: repeat;
   background-size: cover;
   display: flex;
@@ -19,7 +19,7 @@ const Container = styled.div`
     flex-wrap: wrap;
   }
   @media screen and (max-width: 500px) {
-    background-image: url("/ph/home_blogsheadermb_png.png");
+    background-image: url("/ph/home_blogsheadermb_png.svg");
   }
 `;
 
@@ -182,7 +182,7 @@ const Header = ({ blogData }) => {
                       src={
                         blogData
                           ? blogData[0]?.cover_photo
-                          : "/ph/home_blog1_webp.png"
+                          : "/ph/home_blog1_webp.svg"
                       }
                       alt="headerb"
                     />

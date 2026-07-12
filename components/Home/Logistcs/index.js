@@ -9,7 +9,7 @@ import { AnimationOnScroll } from "react-animation-on-scroll";
 import { useRouter } from "next/router";
 import Image from "next/image";
 const Container = styled.div`
-  background-image: url("/ph/home_logisticsbg_png.png");
+  background-image: url("/ph/home_logisticsbg_png.svg");
   background-repeat: repeat;
   background-size: cover;
   display: flex;
@@ -68,26 +68,26 @@ const SignUp = styled(Button)`
 const data = [
   {
     image:
-      "/ph/home_logisticdrayageapp_png.png",
+      "/ph/home_logisticdrayageapp_png.svg",
     width: "163px",
     height: "154px",
   },
   {
     image:
-      "/ph/home_logistictruckapp_png.png",
+      "/ph/home_logistictruckapp_png.svg",
     width: "203px",
     height: "154px",
   },
   {
     image:
-      "/ph/home_logisticbatchapp_png.png",
+      "/ph/home_logisticbatchapp_png.svg",
     width: "163px",
     height: "154px",
   },
 
   {
     image:
-      "/ph/home_logisticrubyapp_png.png",
+      "/ph/home_logisticrubyapp_png.svg",
     width: "163px",
     height: "154px",
   },
@@ -127,7 +127,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="/ph/home_logisticdrayageapp_png.png"
+                  src="/ph/home_logisticdrayageapp_png.svg"
                   width="157px"
                   height="106px"
                   alt="logisticdrayageapp"
@@ -139,7 +139,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="/ph/home_logistictruckapp_png.png"
+                  src="/ph/home_logistictruckapp_png.svg"
                   width="177px"
                   height="106px"
                   alt="logistictruckapp"
@@ -151,7 +151,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="/ph/home_logisticbatchapp_png.png"
+                  src="/ph/home_logisticbatchapp_png.svg"
                   width="106px"
                   height="106px"
                   objectFit="contain"
@@ -164,7 +164,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="/ph/home_logisticrubyapp_png.png"
+                  src="/ph/home_logisticrubyapp_png.svg"
                   width="108px"
                   height="106px"
                   alt="logisticrubyapp"

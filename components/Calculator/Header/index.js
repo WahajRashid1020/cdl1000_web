@@ -10,7 +10,7 @@ const ContainerWeb = styled.div`
   background-color: white;
 `;
 const Container = styled.div`
-  background-image: url("/ph/calculator_calculatorbg_png.png");
+  background-image: url("/ph/calculator_calculatorbg_png.svg");
   background-repeat: no-repeat;
   background-size: contain;
   display: flex;

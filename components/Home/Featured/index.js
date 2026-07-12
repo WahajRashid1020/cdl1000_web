@@ -32,19 +32,19 @@ const ContainerMobile = styled.div`
 const data = [
   {
     image:
-      "/ph/home_usatoday_png.png",
+      "/ph/home_usatoday_png.svg",
   },
   {
-    image: "/ph/home_foxnews_png.png",
+    image: "/ph/home_foxnews_png.svg",
   },
   {
-    image: "/ph/home_nbc_png.png",
+    image: "/ph/home_nbc_png.svg",
   },
   {
-    image: "/ph/home_forbes_png.png",
+    image: "/ph/home_forbes_png.svg",
   },
   {
-    image: "/ph/home_cbs_png.png",
+    image: "/ph/home_cbs_png.svg",
   },
 ];
 
@@ -60,7 +60,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/ph/home_usatoday_png.png"
+                  src="/ph/home_usatoday_png.svg"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -73,7 +73,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/ph/home_foxnews_png.png"
+                  src="/ph/home_foxnews_png.svg"
                   height={100}
                   width={100}
                   objectFit="contain"
@@ -86,7 +86,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/ph/home_nbc_png.png"
+                  src="/ph/home_nbc_png.svg"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -99,7 +99,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/ph/home_forbes_png.png"
+                  src="/ph/home_forbes_png.svg"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -112,7 +112,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/ph/home_cbs_png.png"
+                  src="/ph/home_cbs_png.svg"
                   height={150}
                   width={150}
                   objectFit="contain"

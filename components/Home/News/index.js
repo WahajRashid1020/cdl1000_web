@@ -19,7 +19,7 @@ const ContainerWeb = styled.div`
   }
 `;
 const Main = styled.div`
-  background-image: url("/ph/home_newsbg_jpeg.png");
+  background-image: url("/ph/home_newsbg_jpeg.svg");
   background-repeat: no-repeat;
   background-size: cover;
   display: flex;
@@ -178,7 +178,7 @@ const News = () => {
                             </ReadMore>
                           </Col>
                           <Col xs={22} sm={22} md={8} lg={6} xl={6} xxl={6}>
-                            <ImgNews src="/ph/home_newsarrow_png.png" />
+                            <ImgNews src="/ph/home_newsarrow_png.svg" />
                           </Col>
                         </Row>
                       </Card>

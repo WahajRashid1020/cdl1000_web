@@ -135,7 +135,7 @@ const Header = () => {
                 width={358}
                 height={357}
                 objectFit="contain"
-                src="/ph/shipper_drayage_daasbg_png.png"
+                src="/ph/shipper_drayage_daasbg_png.svg"
                 alt="daasbg"
               />
             </AnimationOnScroll>

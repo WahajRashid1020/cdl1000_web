@@ -153,7 +153,7 @@ const Login = () => {
                   objectFit="contain"
                   width={520}
                   height={520}
-                  src="/ph/login_drayagesignup_png.png"
+                  src="/ph/login_drayagesignup_png.svg"
                   alt="drayagesignup"
                 />
               </Col>
@@ -172,7 +172,7 @@ const Login = () => {
                   objectFit="contain"
                   width={500}
                   height={500}
-                  src="/ph/login_drayagesignupdots_png.png"
+                  src="/ph/login_drayagesignupdots_png.svg"
                   alt="drayagesignupdots"
                 />
               </Col>

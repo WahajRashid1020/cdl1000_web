@@ -134,7 +134,7 @@ const Web = () => {
                     width={150}
                     height={100}
                     objectFit="contain"
-                    src="/ph/home_google_png.png"
+                    src="/ph/home_google_png.svg"
                     alt="google"
                   />
                 </a>
@@ -149,7 +149,7 @@ const Web = () => {
                 width={250}
                 height={100}
                 objectFit="contain"
-                src="/ph/home_cdllogolight_png.png"
+                src="/ph/home_cdllogolight_png.svg"
                 alt="cdllogo"
               />
               <TabSocial>
@@ -236,7 +236,7 @@ const Web = () => {
                 height={100}
                 alt="inc"
                 objectFit="contain"
-                src="/ph/home_inc5000_webp.png"
+                src="/ph/home_inc5000_webp.svg"
               />
             </Col>
           </Row> */}
@@ -257,7 +257,7 @@ const App = () => {
                 height={100}
                 alt="logo"
                 objectFit="contain"
-                src="/ph/home_cdllogolight_png.png"
+                src="/ph/home_cdllogolight_png.svg"
               />
               <TabSocial>
                 <Row>
@@ -346,7 +346,7 @@ const App = () => {
                     height={100}
                     objectFit="contain"
                     alt="google"
-                    src="/ph/home_google_png.png"
+                    src="/ph/home_google_png.svg"
                   />
                 </a>
               </AnimationOnScroll>
@@ -373,7 +373,7 @@ const App = () => {
               height={100}
               alt="inc"
               objectFit="contain"
-              src="/ph/home_inc5000_webp.png"
+              src="/ph/home_inc5000_webp.svg"
               style={{ marginTop: "1rem" }}
             />
           </Row> */}

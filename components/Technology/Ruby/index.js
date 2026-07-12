@@ -82,7 +82,7 @@ const Ruby = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="/ph/career_arrow_png.png"
+                    src="/ph/career_arrow_png.svg"
                   />              <Bullet>Simply tell Ruby your requirement</Bullet>
             </Row>
           </AnimationOnScroll>
@@ -92,7 +92,7 @@ const Ruby = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="/ph/career_arrow_png.png"
+                    src="/ph/career_arrow_png.svg"
                   />              <Bullet>Ask for and confirm your price</Bullet>
             </Row>
           </AnimationOnScroll>
@@ -102,7 +102,7 @@ const Ruby = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="/ph/career_arrow_png.png"
+                    src="/ph/career_arrow_png.svg"
                   />              <Bullet style={{ width: "80%" }}>
                 Then forget about your freight, safe in the knowledge that Ruby
                 will keep you updated on its progress every step of the way
@@ -133,7 +133,7 @@ const Ruby = () => {
 
               width={520}
               height={520}
-              src="/ph/carriers_rubyleft_webp.png" 
+              src="/ph/carriers_rubyleft_webp.svg" 
               alt="rubyleft"
               />
             </AnimationOnScroll>

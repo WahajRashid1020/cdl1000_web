@@ -35,7 +35,7 @@ const LeftContainer = styled.div`
   align-items: bottom;
   background-color: #eedfce;
   &:hover {
-    background-image: url("/ph/career_shipperhov_png.png");
+    background-image: url("/ph/career_shipperhov_png.svg");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -49,7 +49,7 @@ const CenterContainer = styled.div`
   align-items: bottom;
   background-color: white;
   &:hover {
-    background-image: url("/ph/career_shipperhov_png.png");
+    background-image: url("/ph/career_shipperhov_png.svg");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -64,7 +64,7 @@ const RightContainer = styled.div`
   align-items: bottom;
   background-color: #eedfce;
   &:hover {
-    background-image: url("/ph/career_shipperhov_png.png");
+    background-image: url("/ph/career_shipperhov_png.svg");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -109,7 +109,7 @@ const Services = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="/ph/shipper_servicedrayage_png.png"
+                  src="/ph/shipper_servicedrayage_png.svg"
                   objectFit="contain"
                   width={136}
                   height={152}
@@ -145,7 +145,7 @@ const Services = () => {
                   </More>
                 </Col>
                 <Col xs={6} sm={4} md={4} lg={8} xl={4} xxl={6}>
-                  <ArrowImg src="/ph/career_arrow_png.png" alt="arrow"/>
+                  <ArrowImg src="/ph/career_arrow_png.svg" alt="arrow"/>
                 </Col>
               </Row>
             </AnimationOnScroll>
@@ -158,7 +158,7 @@ const Services = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <ServicesImg
-                  src="/ph/shipper_servicetruckload_png.png"
+                  src="/ph/shipper_servicetruckload_png.svg"
                   objectFit="contain"
                   width={150}
                   height={150}
@@ -194,7 +194,7 @@ const Services = () => {
                   </More>
                 </Col>
                 <Col xs={6} sm={4} md={4} lg={8} xl={4} xxl={6}>
-                  <ArrowImg src="/ph/career_arrow_png.png" alt="arrow" />
+                  <ArrowImg src="/ph/career_arrow_png.svg" alt="arrow" />
                 </Col>
               </Row>
             </AnimationOnScroll>
@@ -207,7 +207,7 @@ const Services = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <ServicesImg
-                  src="/ph/shipper_serviceruby_png.png"
+                  src="/ph/shipper_serviceruby_png.svg"
                   objectFit="contain"
                   width={136}
                   height={150}
@@ -243,7 +243,7 @@ const Services = () => {
                   </More>
                 </Col>
                 <Col xs={6} sm={4} md={4} lg={8} xl={4} xxl={6}>
-                  <ArrowImg src="/ph/career_arrow_png.png" alt="arrow" />
+                  <ArrowImg src="/ph/career_arrow_png.svg" alt="arrow" />
                 </Col>
               </Row>
             </AnimationOnScroll>

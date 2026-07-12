@@ -105,7 +105,7 @@ const Trackingload = () => {
                     layout="fill"
                     objectFit="contain"
                     style={{ marginBottom: "20px" }}
-                    src="/ph/carriers_batchlaptopmobile_png.png"
+                    src="/ph/carriers_batchlaptopmobile_png.svg"
                     alt="shipruby"
                   />
                 </AnimationOnScroll>
@@ -151,7 +151,7 @@ const Trackingload = () => {
                     layout="fill"
                     style={{ marginTop: 3, marginBottom: 20 }}
                     objectFit="contain"
-                    src="/ph/carriers_rubyleft_webp.png"
+                    src="/ph/carriers_rubyleft_webp.svg"
                     alt="rubyleftt"
                   />
                 </AnimationOnScroll>

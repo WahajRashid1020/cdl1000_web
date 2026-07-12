@@ -5,7 +5,7 @@ import { Button } from "antd";
 import { AnimationOnScroll } from "react-animation-on-scroll";
 import Image from "next/image";
 const Container = styled.div`
-  background-image: url("/ph/home_batchbg_png.png");
+  background-image: url("/ph/home_batchbg_png.svg");
   background-repeat: repeat;
   background-size: cover;
   display: flex;
@@ -65,7 +65,7 @@ const Batch = () => {
                 objectFit="contain"
                 width={200}
                 height={200}
-                src="/ph/home_batch_png.png"
+                src="/ph/home_batch_png.svg"
                 alt="batch"
               />
             </AnimationOnScroll>
@@ -101,7 +101,7 @@ const Batch = () => {
                 objectFit="contain"
                 width={500}
                 height={500}
-                // src="/ph/home_batchlaptop_webp.png"
+                // src="/ph/home_batchlaptop_webp.svg"
                 src="/static/Laptop-3.png"
                 alt="batchLaptop"
               />
