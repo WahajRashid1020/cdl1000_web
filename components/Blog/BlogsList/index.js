@@ -2,7 +2,10 @@ import React from "react";
 import { Col, Row, Button, Card } from "antd";
 import styled from "styled-components";
 import { AnimationOnScroll } from "react-animation-on-scroll";
-import Lottie from "react-lottie-player";
+import dynamic from "next/dynamic";
+// lottie-web touches `document` on import, which breaks SSR/prerender.
+// Load it client-side only.
+const Lottie = dynamic(() => import("react-lottie-player"), { ssr: false });
 import Loader from "../../../common/loader.json";
 import { useRouter } from "next/router";
 import Image from "next/image";

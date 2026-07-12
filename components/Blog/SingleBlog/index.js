@@ -1,7 +1,10 @@
 import { Row, Col } from "antd";
 import { useRouter } from "next/router";
 import React, { useState, useEffect } from "react";
-import Lottie from "react-lottie-player";
+import dynamic from "next/dynamic";
+// lottie-web touches `document` on import, which breaks SSR/prerender.
+// Load it client-side only.
+const Lottie = dynamic(() => import("react-lottie-player"), { ssr: false });
 import styled from "styled-components";
 import apiRequest from "../../../common/apiRequest";
 import Loader from "../../../common/loader.json";
