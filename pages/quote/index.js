@@ -6,7 +6,14 @@ import { motion } from "framer-motion";
 import { Elements } from "@stripe/react-stripe-js";
 import { loadStripe } from "@stripe/stripe-js";
 const Footer = dynamic(() => import("../../components/Home/Footer"));
-const stripePromise = loadStripe(`${process.env.NEXT_PUBLIC_STRIPE}`);
+// Only initialise Stripe when a real publishable key is configured. Without
+// this guard, a missing/placeholder key makes loadStripe throw and blanks the
+// page. With null, <Elements> stays disabled but the page still renders.
+const stripeKey = process.env.NEXT_PUBLIC_STRIPE;
+const stripePromise =
+  stripeKey && stripeKey.startsWith("pk_") && !stripeKey.includes("your_stripe")
+    ? loadStripe(stripeKey)
+    : null;
 const quote = () => {
   return (
     <motion.main
