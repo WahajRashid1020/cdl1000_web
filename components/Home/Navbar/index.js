@@ -290,27 +290,12 @@ const Navbar = ({ black = false }) => {
                 style={{ width: 430, marginTop: "1rem" }}
               >
                 <Col>
-                  <Popover
-                    placement="bottom"
-                    content={popOverContent}
-                    trigger="hover"
-                  >
-                    <Li
-                      small={small}
-                      hash="#home"
-                      onClick={() => router.push("/shippers")}
-                    >
-                      Shippers
-                    </Li>
-                  </Popover>
-                </Col>
-                <Col>
                   <Li
                     small={small}
-                    hash="#carriers"
-                    onClick={() => router.push("/carriers")}
+                    hash="#home"
+                    onClick={() => router.push("/shippers")}
                   >
-                    Carriers
+                    Shippers
                   </Li>
                 </Col>
                 <Col>
@@ -320,26 +305,6 @@ const Navbar = ({ black = false }) => {
                     onClick={() => router.push("/blog")}
                   >
                     Blog
-                  </Li>
-                </Col>
-                <Col>
-                  <Popover
-                    placement="bottom"
-                    content={popOverSupport}
-                    trigger="hover"
-                  >
-                    <Li small={small} hash="#home">
-                      Support
-                    </Li>
-                  </Popover>
-                </Col>
-                <Col>
-                  <Li
-                    small={small}
-                    hash="#blog"
-                    onClick={() => router.push("/career")}
-                  >
-                    Join us
                   </Li>
                 </Col>
                 <Col>
@@ -426,108 +391,14 @@ const Navbar = ({ black = false }) => {
         </Row>
         <Row justify="flex-start">
           <Col span={24}>
-            <CollapseStyled expandIconPosition="end" accordion>
-              <Panel
-                style={{
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  fontFamily: '"Montserrat", sans-serif',
-                }}
-                header="Shippers"
-                key="1"
-              >
-                <Menu>
-                  <Menu.Item
-                    onClick={() => {
-                      setVisibleDrawer(false);
-                      router.push("/shippers");
-                    }}
-                    key={4}
-                  >
-                    Overview
-                  </Menu.Item>
-                  <Menu.Item
-                    onClick={() => {
-                      setVisibleDrawer(false);
-                      router.push("/drayage");
-                    }}
-                    key={1}
-                    icon={
-                      <img
-                        src={
-                          "/ph/home_drayage_png.svg"
-                        }
-                        alt="drayage"
-                      />
-                    }
-                  >
-                    Drayage
-                  </Menu.Item>
-                  <Menu.Item
-                    key={2}
-                    icon={
-                      <img
-                        width={28}
-                        src={
-                          "/ph/shipper_servicetruckload_png.svg"
-                        }
-                        alt="serviceTruckload"
-                      />
-                    }
-                    onClick={() => {
-                      setVisibleDrawer(false);
-                      router.push("/truckload");
-                    }}
-                  >
-                    Truckload
-                  </Menu.Item>
-                  <Menu.Item
-                    key={3}
-                    icon={
-                      <img
-                        src={
-                          "/ph/home_technology_png.svg"
-                        }
-                        alt="technology"
-                      />
-                    }
-                    onClick={() => {
-                      setVisibleDrawer(false);
-                      router.push("/technology");
-                    }}
-                  >
-                    Technology
-                  </Menu.Item>
-                  <Menu.Item
-                    key={3}
-                    icon={
-                      <img
-                        src={
-                          "/ph/home_technology_png.svg"
-                        }
-                        alt="technology"
-                      />
-                    }
-                    onClick={() => {
-                      setVisibleDrawer(false);
-                      router.push("/daas");
-                    }}
-                  >
-                    Daas
-                  </Menu.Item>
-                </Menu>
-              </Panel>
-            </CollapseStyled>
-
-            <br />
             <LiMobile
-              hash="#carriers"
+              hash="#home"
               onClick={() => {
                 setVisibleDrawer(false);
-                router.push("/carriers");
+                router.push("/shippers");
               }}
             >
-              Carriers
+              Shippers
             </LiMobile>
             <br />
             <LiMobile
@@ -538,49 +409,6 @@ const Navbar = ({ black = false }) => {
               }}
             >
               Blog
-            </LiMobile>
-            <br />
-            <CollapseStyled expandIconPosition="end" accordion>
-              <Panel
-                style={{
-                  fontSize: "15px",
-                  fontWeight: "600",
-                  fontFamily: '"Montserrat", sans-serif',
-                }}
-                header="Support"
-                key="1"
-              >
-                <Menu>
-                  <Menu.Item
-                    key={2}
-                    onClick={() => {
-                      setVisibleDrawer(false);
-                      router.push("/contacts");
-                    }}
-                  >
-                    Contact us
-                  </Menu.Item>
-                  <Menu.Item
-                    key={3}
-                    onClick={() => {
-                      setVisibleDrawer(false);
-                      router.push("/agency");
-                    }}
-                  >
-                    Agency
-                  </Menu.Item>
-                </Menu>
-              </Panel>
-            </CollapseStyled>
-            <br />
-            <LiMobile
-              hash="#blog"
-              onClick={() => {
-                setVisibleDrawer(false);
-                router.push("/career");
-              }}
-            >
-              Join us
             </LiMobile>
             <br />
             {!user ? (
