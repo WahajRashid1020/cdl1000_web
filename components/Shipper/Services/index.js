@@ -35,7 +35,7 @@ const LeftContainer = styled.div`
   align-items: bottom;
   background-color: #eedfce;
   &:hover {
-    background-image: url("https://storage.googleapis.com/cdl_website_assets/career/shipperhov.png");
+    background-image: url("/placeholder.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -49,7 +49,7 @@ const CenterContainer = styled.div`
   align-items: bottom;
   background-color: white;
   &:hover {
-    background-image: url("https://storage.googleapis.com/cdl_website_assets/career/shipperhov.png");
+    background-image: url("/placeholder.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -64,7 +64,7 @@ const RightContainer = styled.div`
   align-items: bottom;
   background-color: #eedfce;
   &:hover {
-    background-image: url("https://storage.googleapis.com/cdl_website_assets/career/shipperhov.png");
+    background-image: url("/placeholder.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -109,7 +109,7 @@ const Services = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/Shipper/serviceDrayage.png"
+                  src="/placeholder.png"
                   objectFit="contain"
                   width={136}
                   height={152}
@@ -145,7 +145,7 @@ const Services = () => {
                   </More>
                 </Col>
                 <Col xs={6} sm={4} md={4} lg={8} xl={4} xxl={6}>
-                  <ArrowImg src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png" alt="arrow"/>
+                  <ArrowImg src="/placeholder.png" alt="arrow"/>
                 </Col>
               </Row>
             </AnimationOnScroll>
@@ -158,7 +158,7 @@ const Services = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <ServicesImg
-                  src="https://storage.googleapis.com/cdl_website_assets/Shipper/serviceTruckload.png"
+                  src="/placeholder.png"
                   objectFit="contain"
                   width={150}
                   height={150}
@@ -194,7 +194,7 @@ const Services = () => {
                   </More>
                 </Col>
                 <Col xs={6} sm={4} md={4} lg={8} xl={4} xxl={6}>
-                  <ArrowImg src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png" alt="arrow" />
+                  <ArrowImg src="/placeholder.png" alt="arrow" />
                 </Col>
               </Row>
             </AnimationOnScroll>
@@ -207,7 +207,7 @@ const Services = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <ServicesImg
-                  src="https://storage.googleapis.com/cdl_website_assets/Shipper/serviceRuby.png"
+                  src="/placeholder.png"
                   objectFit="contain"
                   width={136}
                   height={150}
@@ -243,7 +243,7 @@ const Services = () => {
                   </More>
                 </Col>
                 <Col xs={6} sm={4} md={4} lg={8} xl={4} xxl={6}>
-                  <ArrowImg src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png" alt="arrow" />
+                  <ArrowImg src="/placeholder.png" alt="arrow" />
                 </Col>
               </Row>
             </AnimationOnScroll>

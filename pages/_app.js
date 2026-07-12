@@ -79,7 +79,7 @@ function MyApp({ Component, pageProps }) {
         <meta property="og:type" content="website" />
         <meta
           property="og:image"
-          content="https://storage.googleapis.com/cdl_website_assets/cdl.jpeg"
+          content="/placeholder.png"
         />
         <meta
           property="og:description"

@@ -153,7 +153,7 @@ const Login = () => {
                   objectFit="contain"
                   width={520}
                   height={520}
-                  src="https://storage.googleapis.com/cdl_website_assets/login/drayagesignup.png"
+                  src="/placeholder.png"
                   alt="drayagesignup"
                 />
               </Col>
@@ -172,7 +172,7 @@ const Login = () => {
                   objectFit="contain"
                   width={500}
                   height={500}
-                  src="https://storage.googleapis.com/cdl_website_assets/login/drayagesignupdots.png"
+                  src="/placeholder.png"
                   alt="drayagesignupdots"
                 />
               </Col>

@@ -100,7 +100,7 @@ const Program = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                    src="/placeholder.png"
                   />
                   <Bullet>{item}</Bullet>
                 </Row>
@@ -131,7 +131,7 @@ const Program = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                    src="/placeholder.png"
                   />
                   <Bullet>{item}</Bullet>
                 </Row>
@@ -162,7 +162,7 @@ const Program = () => {
                     width={20}
                     height={20}
                     alt="arrow"
-                    src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                    src="/placeholder.png"
                   />
                   <Bullet>{item}</Bullet>
                 </Row>

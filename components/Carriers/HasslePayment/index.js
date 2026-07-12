@@ -69,7 +69,7 @@ const HasslePayment = () => {
                     layout="fill"
                     objectFit="contain"
                     style={{ marginBottom: 20 }}
-                    src="https://storage.googleapis.com/cdl_website_assets/Carriers/batchLaptopMobile.png"
+                    src="/placeholder.png"
                     alt="batch laptop"
                   />
                 </AnimationOnScroll>
@@ -101,7 +101,7 @@ const HasslePayment = () => {
                       layout="fill"
                       style={{ marginTop: 3, marginBottom: 20 }}
                       objectFit="contain"
-                      src="https://storage.googleapis.com/cdl_website_assets/Carriers/rubyleft.webp"
+                      src="/placeholder.png"
                       alt="rubyleft"
                     />
                   </AnimationOnScroll>

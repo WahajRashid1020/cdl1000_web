@@ -135,7 +135,7 @@ const Header = () => {
                 width={358}
                 height={357}
                 objectFit="contain"
-                src="https://storage.googleapis.com/cdl_website_assets/Shipper/drayage/daasbg.png"
+                src="/placeholder.png"
                 alt="daasbg"
               />
             </AnimationOnScroll>

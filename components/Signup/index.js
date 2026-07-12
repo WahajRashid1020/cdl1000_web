@@ -158,7 +158,7 @@ const Signup = () => {
                   width={500}
                   height={500}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/login/drayagesignup.png"
+                  src="/placeholder.png"
                   alt="drysignup"
                 />
               </Col>
@@ -177,7 +177,7 @@ const Signup = () => {
                   width={400}
                   height={400}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/login/drayagesignupdots.png"
+                  src="/placeholder.png"
                   alt="signupdots"
                 />
               </Col>

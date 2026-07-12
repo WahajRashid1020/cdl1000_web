@@ -130,7 +130,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -166,7 +166,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -200,7 +200,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -233,7 +233,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ color: "#fff", width: "80%" }}>
@@ -270,7 +270,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -303,7 +303,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -337,7 +337,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -370,7 +370,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ color: "#fff", width: "80%" }}>
@@ -407,7 +407,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -439,7 +439,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -475,7 +475,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ width: "80%" }}>{item}</Bullet>
@@ -509,7 +509,7 @@ const Detail = () => {
                         width={20}
                         height={20}
                         objectFit="contain"
-                        src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                        src="/placeholder.png"
                         alt="ar"
                       />
                       <Bullet style={{ color: "#fff", width: "80%" }}>

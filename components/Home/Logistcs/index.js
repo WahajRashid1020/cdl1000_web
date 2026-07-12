@@ -9,7 +9,7 @@ import { AnimationOnScroll } from "react-animation-on-scroll";
 import { useRouter } from "next/router";
 import Image from "next/image";
 const Container = styled.div`
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/home/logisticsbg.png");
+  background-image: url("/placeholder.png");
   background-repeat: repeat;
   background-size: cover;
   display: flex;
@@ -68,26 +68,26 @@ const SignUp = styled(Button)`
 const data = [
   {
     image:
-      "https://storage.googleapis.com/cdl_website_assets/home/logisticdrayageapp.png",
+      "/placeholder.png",
     width: "163px",
     height: "154px",
   },
   {
     image:
-      "https://storage.googleapis.com/cdl_website_assets/home/logistictruckapp.png",
+      "/placeholder.png",
     width: "203px",
     height: "154px",
   },
   {
     image:
-      "https://storage.googleapis.com/cdl_website_assets/home/logisticbatchapp.png",
+      "/placeholder.png",
     width: "163px",
     height: "154px",
   },
 
   {
     image:
-      "https://storage.googleapis.com/cdl_website_assets/home/logisticrubyapp.png",
+      "/placeholder.png",
     width: "163px",
     height: "154px",
   },
@@ -127,7 +127,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/logisticdrayageapp.png"
+                  src="/placeholder.png"
                   width="157px"
                   height="106px"
                   alt="logisticdrayageapp"
@@ -139,7 +139,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/logistictruckapp.png"
+                  src="/placeholder.png"
                   width="177px"
                   height="106px"
                   alt="logistictruckapp"
@@ -151,7 +151,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/logisticbatchapp.png"
+                  src="/placeholder.png"
                   width="106px"
                   height="106px"
                   objectFit="contain"
@@ -164,7 +164,7 @@ const Logistics = () => {
             <AnimationOnScroll animateIn="animate__fadeInUp" duration={2}>
               <Row justify="center">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/logisticrubyapp.png"
+                  src="/placeholder.png"
                   width="108px"
                   height="106px"
                   alt="logisticrubyapp"

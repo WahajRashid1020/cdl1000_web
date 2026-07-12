@@ -38,7 +38,7 @@ const RightContainer = styled.div`
     display: none;
   }
   background-size: cover;
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/Shipper/drayage/blueTruck.jpeg");
+  background-image: url("/placeholder.png");
   background-position: center;
   display: flex;
   justify-content: center;
@@ -52,7 +52,7 @@ const RightContainerMobile = styled.div`
   height: 50vh;
   width: 100vw;
   background-size: cover;
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/Shipper/drayage/blueTruck.jpeg");
+  background-image: url("/placeholder.png");
   background-position: center;
   display: flex;
   justify-content: center;

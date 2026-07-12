@@ -83,7 +83,7 @@ const ShipperCarriers = () => {
                   objectFit="contain"
                   width="253px"
                   height="253px"
-                  src="https://storage.googleapis.com/cdl_website_assets/home/forshippers.webp"
+                  src="/placeholder.png"
                   alt="forshippers"
                 />
               </AnimationOnScroll>
@@ -119,7 +119,7 @@ const ShipperCarriers = () => {
                   objectFit="contain"
                   width="253px"
                   height="253px"
-                  src="https://storage.googleapis.com/cdl_website_assets/home/forcarriers.webp"
+                  src="/placeholder.png"
                   alt="forcarriers"
                 />
               </AnimationOnScroll>

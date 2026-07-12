@@ -163,7 +163,7 @@ const BlogList = ({ blogData, loading }) => {
                         src={
                           item?.cover_photo
                             ? item?.cover_photo
-                            : "https://storage.googleapis.com/cdl_website_assets/home/blog1.webp"
+                            : "/placeholder.png"
                         }
                       />
                     }
@@ -191,7 +191,7 @@ const BlogList = ({ blogData, loading }) => {
           ))
         ) : (
           <Image
-            src="https://storage.googleapis.com/cdl_website_assets/home/Nodata-cuate.svg"
+            src="/placeholder.png"
             alt="empty"
             objectFit="contain"
             width={500}

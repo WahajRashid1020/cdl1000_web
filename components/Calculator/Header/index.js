@@ -10,7 +10,7 @@ const ContainerWeb = styled.div`
   background-color: white;
 `;
 const Container = styled.div`
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/calculator/calculatorbg.png");
+  background-image: url("/placeholder.png");
   background-repeat: no-repeat;
   background-size: contain;
   display: flex;

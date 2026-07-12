@@ -32,19 +32,19 @@ const ContainerMobile = styled.div`
 const data = [
   {
     image:
-      "https://storage.googleapis.com/cdl_website_assets/home/usaToday.png",
+      "/placeholder.png",
   },
   {
-    image: "https://storage.googleapis.com/cdl_website_assets/home/foxNews.png",
+    image: "/placeholder.png",
   },
   {
-    image: "https://storage.googleapis.com/cdl_website_assets/home/nbc.png",
+    image: "/placeholder.png",
   },
   {
-    image: "https://storage.googleapis.com/cdl_website_assets/home/forbes.png",
+    image: "/placeholder.png",
   },
   {
-    image: "https://storage.googleapis.com/cdl_website_assets/home/cbs.png",
+    image: "/placeholder.png",
   },
 ];
 
@@ -60,7 +60,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/usaToday.png"
+                  src="/placeholder.png"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -73,7 +73,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/foxNews.png"
+                  src="/placeholder.png"
                   height={100}
                   width={100}
                   objectFit="contain"
@@ -86,7 +86,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/nbc.png"
+                  src="/placeholder.png"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -99,7 +99,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/forbes.png"
+                  src="/placeholder.png"
                   height={150}
                   width={150}
                   objectFit="contain"
@@ -112,7 +112,7 @@ const Featured = () => {
             <Row justify="center">
               <AnimationOnScroll animateIn="animate__fadeInUp">
                 <Image
-                  src="https://storage.googleapis.com/cdl_website_assets/home/cbs.png"
+                  src="/placeholder.png"
                   height={150}
                   width={150}
                   objectFit="contain"

@@ -19,7 +19,7 @@ const ContainerWeb = styled.div`
   }
 `;
 const Main = styled.div`
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/home/Newsbg.jpeg");
+  background-image: url("/placeholder.png");
   background-repeat: no-repeat;
   background-size: cover;
   display: flex;
@@ -178,7 +178,7 @@ const News = () => {
                             </ReadMore>
                           </Col>
                           <Col xs={22} sm={22} md={8} lg={6} xl={6} xxl={6}>
-                            <ImgNews src="https://storage.googleapis.com/cdl_website_assets/home/newsarrow.png" />
+                            <ImgNews src="/placeholder.png" />
                           </Col>
                         </Row>
                       </Card>

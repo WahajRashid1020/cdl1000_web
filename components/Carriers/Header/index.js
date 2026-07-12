@@ -105,7 +105,7 @@ const Header = () => {
                 height={400}
                 width={400}
                 objectFit="contain"
-                src="https://storage.googleapis.com/cdl_website_assets/Carriers/forcarriers.webp"
+                src="/placeholder.png"
                 alt="forcarriers"
               />
             </AnimationOnScroll>

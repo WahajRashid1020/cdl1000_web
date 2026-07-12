@@ -52,7 +52,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/pto.png"
+                  src="/placeholder.png"
                   alt="pto"
                 />
               </Row>
@@ -69,7 +69,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/401k.png"
+                  src="/placeholder.png"
                   alt="401k"
                 />
               </Row>
@@ -85,7 +85,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/life%20insurance.png"
+                  src="/placeholder.png"
                   alt="life insurance"
                 />
               </Row>
@@ -102,7 +102,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/paid%20holidays.png"
+                  src="/placeholder.png"
                   alt="paid holidays"
                 />
               </Row>
@@ -118,7 +118,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/medical%20benefits.png"
+                  src="/placeholder.png"
                   alt="medical benefit"
                 />
               </Row>
@@ -134,7 +134,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/dental.png"
+                  src="/placeholder.png"
                   alt="dental"
                 />
               </Row>
@@ -150,7 +150,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/vision%20insurance.png"
+                  src="/placeholder.png"
                   alt="vission insurance"
                 />
               </Row>
@@ -166,7 +166,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/compensation.png"
+                  src="/placeholder.png"
                   alt="compensation"
                 />
               </Row>
@@ -182,7 +182,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/supplemental%20offering.png"
+                  src="/placeholder.png"
                   alt="supplemental"
                 />
               </Row>
@@ -198,7 +198,7 @@ const Benefits = () => {
                   height={64}
                   width={64}
                   objectFit="contain"
-                  src="https://storage.googleapis.com/cdl_website_assets/career/snacks.png"
+                  src="/placeholder.png"
                   alt="snacks"
                 />
               </Row>

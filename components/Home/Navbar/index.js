@@ -147,7 +147,7 @@ const Navbar = ({ black = false }) => {
           icon={
             <img
               src={
-                "https://storage.googleapis.com/cdl_website_assets/home/drayage.png"
+                "/placeholder.png"
               }
               alt="drayage"
             />
@@ -161,7 +161,7 @@ const Navbar = ({ black = false }) => {
             <img
               width={28}
               src={
-                "https://storage.googleapis.com/cdl_website_assets/Shipper/serviceTruckload.png"
+                "/placeholder.png"
               }
               alt="serviceTruckload"
             />
@@ -174,7 +174,7 @@ const Navbar = ({ black = false }) => {
           icon={
             <img
               src={
-                "https://storage.googleapis.com/cdl_website_assets/home/technology.png"
+                "/placeholder.png"
               }
               alt="technology"
             />
@@ -188,7 +188,7 @@ const Navbar = ({ black = false }) => {
             <img
               width={28}
               src={
-                "https://storage.googleapis.com/cdl_website_assets/home/blackdaas.png"
+                "/placeholder.png"
               }
               alt="daas"
             />
@@ -240,7 +240,7 @@ const Navbar = ({ black = false }) => {
           {visibleDrawer == true ? null : (
             <LogoImg
               small={small}
-              src="https://storage.googleapis.com/cdl_website_assets/home/logo.svg"
+              src="/placeholder.png"
               onClick={() => router.push("/")}
               alt="logo"
             />
@@ -455,7 +455,7 @@ const Navbar = ({ black = false }) => {
                     icon={
                       <img
                         src={
-                          "https://storage.googleapis.com/cdl_website_assets/home/drayage.png"
+                          "/placeholder.png"
                         }
                         alt="drayage"
                       />
@@ -469,7 +469,7 @@ const Navbar = ({ black = false }) => {
                       <img
                         width={28}
                         src={
-                          "https://storage.googleapis.com/cdl_website_assets/Shipper/serviceTruckload.png"
+                          "/placeholder.png"
                         }
                         alt="serviceTruckload"
                       />
@@ -486,7 +486,7 @@ const Navbar = ({ black = false }) => {
                     icon={
                       <img
                         src={
-                          "https://storage.googleapis.com/cdl_website_assets/home/technology.png"
+                          "/placeholder.png"
                         }
                         alt="technology"
                       />
@@ -503,7 +503,7 @@ const Navbar = ({ black = false }) => {
                     icon={
                       <img
                         src={
-                          "https://storage.googleapis.com/cdl_website_assets/home/technology.png"
+                          "/placeholder.png"
                         }
                         alt="technology"
                       />

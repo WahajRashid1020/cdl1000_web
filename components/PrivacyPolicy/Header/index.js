@@ -5,7 +5,7 @@ import { Col, Row, Card } from "antd";
 import { AnimationOnScroll } from "react-animation-on-scroll";
 import Image from "next/image";
 const Container = styled.div`
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/calculator/calculatorbg.png");
+  background-image: url("/placeholder.png");
   background-repeat: no-repeat;
   background-size: cover;
   padding-block: 5rem;
@@ -129,7 +129,7 @@ const Header = () => {
                       width={20}
                       height={20}
                       objectFit="contain"
-                      src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                      src="/placeholder.png"
                       alt="ar"
                     />
                     <Bullet>{item}</Bullet>

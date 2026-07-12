@@ -59,7 +59,7 @@ const Daas = () => {
           <Row justify="center">
             <AnimationOnScroll animateIn="animate__fadeInUp">
               <ImgRuby
-                src="https://storage.googleapis.com/cdl_website_assets/home/Volatiles3.png"
+                src="/placeholder.png"
                 alt="Volatiles3"
               />
             </AnimationOnScroll>
@@ -96,7 +96,7 @@ const Daas = () => {
           <Row justify="center">
             <AnimationOnScroll animateIn="animate__fadeInUp">
               <ImgLeft
-                src="https://storage.googleapis.com/cdl_website_assets/home/daas-right.svg"
+                src="/placeholder.png"
                 alt="daas-right"
               />
             </AnimationOnScroll>

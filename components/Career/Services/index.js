@@ -23,7 +23,7 @@ const LeftContainer = styled.div`
   align-items: center;
   background-color: #eedfce;
   &:hover {
-    background-image: url("https://storage.googleapis.com/cdl_website_assets/career/shipperhov.png");
+    background-image: url("/placeholder.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -41,7 +41,7 @@ const CenterContainer = styled.div`
   align-items: center;
   background-color: white;
   &:hover {
-    background-image: url("https://storage.googleapis.com/cdl_website_assets/career/shipperhov.png");
+    background-image: url("/placeholder.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;
@@ -59,7 +59,7 @@ const RightContainer = styled.div`
   align-items: center;
   background-color: #eedfce;
   &:hover {
-    background-image: url("https://storage.googleapis.com/cdl_website_assets/career/shipperhov.png");
+    background-image: url("/placeholder.png");
     background-repeat: no-repeat;
     background-size: cover;
     cursor: pointer;

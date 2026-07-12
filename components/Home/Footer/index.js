@@ -134,7 +134,7 @@ const Web = () => {
                     width={150}
                     height={100}
                     objectFit="contain"
-                    src="https://storage.googleapis.com/cdl_website_assets/home/google.png"
+                    src="/placeholder.png"
                     alt="google"
                   />
                 </a>
@@ -149,7 +149,7 @@ const Web = () => {
                 width={250}
                 height={100}
                 objectFit="contain"
-                src="https://storage.googleapis.com/cdl_website_assets/home/cdlLogoLight.png"
+                src="/placeholder.png"
                 alt="cdllogo"
               />
               <TabSocial>
@@ -236,7 +236,7 @@ const Web = () => {
                 height={100}
                 alt="inc"
                 objectFit="contain"
-                src="https://storage.googleapis.com/cdl_website_assets/home/inc5000.webp"
+                src="/placeholder.png"
               />
             </Col>
           </Row> */}
@@ -257,7 +257,7 @@ const App = () => {
                 height={100}
                 alt="logo"
                 objectFit="contain"
-                src="https://storage.googleapis.com/cdl_website_assets/home/cdlLogoLight.png"
+                src="/placeholder.png"
               />
               <TabSocial>
                 <Row>
@@ -346,7 +346,7 @@ const App = () => {
                     height={100}
                     objectFit="contain"
                     alt="google"
-                    src="https://storage.googleapis.com/cdl_website_assets/home/google.png"
+                    src="/placeholder.png"
                   />
                 </a>
               </AnimationOnScroll>
@@ -373,7 +373,7 @@ const App = () => {
               height={100}
               alt="inc"
               objectFit="contain"
-              src="https://storage.googleapis.com/cdl_website_assets/home/inc5000.webp"
+              src="/placeholder.png"
               style={{ marginTop: "1rem" }}
             />
           </Row> */}

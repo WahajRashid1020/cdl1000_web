@@ -438,7 +438,7 @@ const Jobopening = () => {
                       height={20}
                       objectFit="contain"
                       width={20}
-                      src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                      src="/placeholder.png"
                       alt="arrow"
                     />
                     <Bullet>{it}</Bullet>
@@ -464,7 +464,7 @@ const Jobopening = () => {
                       width={20}
                       objectFit="contain"
                       height={20}
-                      src="https://storage.googleapis.com/cdl_website_assets/career/arrow.png"
+                      src="/placeholder.png"
                       alt="arr"
                     />
                     <Bullet>{it}</Bullet>

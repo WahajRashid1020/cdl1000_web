@@ -57,7 +57,7 @@ const Ruby = () => {
                 objectFit="contain"
                 width={200}
                 height={200}
-                src="https://storage.googleapis.com/cdl_website_assets/home/ruby.png"
+                src="/placeholder.png"
                 alt="ruby"
               />
             </AnimationOnScroll>
@@ -91,7 +91,7 @@ const Ruby = () => {
                 width={500}
                 height={500}
                 alt="rubyleft"
-                src="https://storage.googleapis.com/cdl_website_assets/Carriers/rubyleft.webp"
+                src="/placeholder.png"
                 objectFit="contain"
               />
             </AnimationOnScroll>

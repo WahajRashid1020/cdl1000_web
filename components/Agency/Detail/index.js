@@ -78,7 +78,7 @@ const Detail = () => {
       title2: "Existing Customers",
       para2:
         "Achieve more by offering more, including brokerage, container terminal management, dedicated fleet operations, and fulfillment services.",
-      img: "https://storage.googleapis.com/cdl_website_assets/agency/agency1.jpg",
+      img: "/placeholder.png",
       bg: "#bea6da",
       pos: true,
     },
@@ -89,7 +89,7 @@ const Detail = () => {
       title2: "Seamless Business",
       para2:
         "Earn uncapped, competitive weekly gross revenue! Please take advantage of our wide network for business opportunities to grow.",
-      img: "https://storage.googleapis.com/cdl_website_assets/agency/Agency2.png",
+      img: "/placeholder.png",
       bg: "#fa4515",
       pos: false,
     },
@@ -100,7 +100,7 @@ const Detail = () => {
       title2: "Expert Support",
       para2:
         "Ensure every challenge is handled as a team with CDL 1000 support 24/7.",
-      img: "https://storage.googleapis.com/cdl_website_assets/agency/Agency3.png",
+      img: "/placeholder.png",
       bg: "#e4e835",
       pos: true,
     },

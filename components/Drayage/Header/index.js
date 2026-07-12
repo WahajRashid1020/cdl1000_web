@@ -5,7 +5,7 @@ import { AnimationOnScroll } from "react-animation-on-scroll";
 import { useRouter } from "next/router";
 import Image from "next/image";
 const Container = styled.div`
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/Shipper/drayage/drayageHeader.png");
+  background-image: url("/placeholder.png");
   background-repeat: repeat;
   background-size: cover;
   display: flex;
@@ -21,7 +21,7 @@ const Container = styled.div`
     flex-wrap: wrap;
   }
   @media screen and (max-width: 450px) {
-    background-image: url("https://storage.googleapis.com/cdl_website_assets/Shipper/drayage/blogsHeaderMB.png");
+    background-image: url("/placeholder.png");
     padding-bottom: 5rem;
   }
 `;
@@ -156,7 +156,7 @@ const Header = () => {
                 
                   objectFit="contain"
                   alt="drayagelogo"
-                  src="https://storage.googleapis.com/cdl_website_assets/Shipper/drayage/drayageLogo.png"
+                  src="/placeholder.png"
                 
                 />
               </AnimationOnScroll>

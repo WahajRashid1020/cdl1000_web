@@ -6,7 +6,7 @@ import PasswordStrengthBar from "react-password-strength-bar";
 import { useRouter } from "next/router";
 
 const Container = styled.div`
-  background-image: url("https://storage.googleapis.com/cdl_website_assets/contactus/calculatorbg.png");
+  background-image: url("/placeholder.png");
   background-repeat: no-repeat;
   background-size: cover;
   padding-block: 5rem;
